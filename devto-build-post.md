@@ -195,4 +195,4 @@ It works on desktop and mobile. No installation needed.
 
 ---
 
-*Built by [Haji Rufai](https://github.com/hajirufai) — creator of [Interview Buddy](https://interview-buddy.com), an AI-powered interview preparation platform.*
+*Built by [Haji Rufai](https://github.com/hajirufai) — creator of Interview Buddy, an AI-powered interview preparation platform.*
