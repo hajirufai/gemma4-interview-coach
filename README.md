@@ -134,7 +134,7 @@ MIT — fork it, improve it, ship it.
 
 **Haji Rufai** — [@hajirufai](https://github.com/hajirufai)
 
-Creator of [Interview Buddy](https://interview-buddy.com), an AI-powered interview preparation platform.
+Creator of Interview Buddy, an AI-powered interview preparation platform.
 
 - GitHub: [@hajirufai](https://github.com/hajirufai)
 - X/Twitter: [@HajiRufai](https://twitter.com/HajiRufai)
